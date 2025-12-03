@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ideas Tracker</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<h1>Ideas Tracker</h1>
+<h2>Add Idea</h2>
+<form method="POST" action="/add-idea">
+    <input type="text" name="idea" placeholder="Your idea here" required>
+    <button type="submit">Add Idea</button>
+</form>
+<h2>Ideas</h2>
+{% for idea in ideas %}
+<div class="idea-card">
+    <h2>{{ idea.idea }}</h2>
+    <p id="votes">Votes: {{ idea.votes }}</p>
+    <div class="flex">
+        <form method="POST" action="/vote/{{ idea.id }}">
+            <button type="submit">Upvote</button>
+        </form>
+        <form method="POST" action="/delete-idea/{{ idea.id }}">
+            <button type="submit">Delete</button>
+        </form></div>
+</div>
+{% endfor %}
+
+</body>
+</html>

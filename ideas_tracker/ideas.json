@@ -1,0 +1,12 @@
+[
+    {
+        "idea": "Add multi-language support to cater to a global audience and improve accessibility.",
+        "votes": 3,
+        "id": 2
+    },
+    {
+        "idea": "Integrate with popular third-party services (e.g., Google Drive, Dropbox) for seamless file management.",
+        "votes": 5,
+        "id": 3
+    }
+]
